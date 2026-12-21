@@ -1,0 +1,13 @@
+#body{
+    /* background-color: #fff; */
+color: black;
+
+}
+.card-title{
+    color: #4f46e5;
+    font-weight: bold;
+}
+.card{
+    background-color: #fff;
+    /* box-shadow: 1px 1px 1px 1px gray; */
+}
